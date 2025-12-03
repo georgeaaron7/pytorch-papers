@@ -2,3 +2,6 @@
 *__pycache__
 *dataset
 .DS_Store
+
+*data
+*util.py
