@@ -39,12 +39,13 @@ class AlexNet(nn.Module):
         return x
         
 
-# alexnet = AlexNet(1000)
-# # x = torch.randn([1, 3, 228, 228])
-# # print(alexnet(x).shape)
+alexnet = AlexNet(1000)
+x = torch.randn([1, 3, 228, 228])
+print(alexnet(x).shape)
 # output: torch.Size([1, 1000])
 
-if __name__ == "__main__":
-    alexnet = AlexNet(1000)
-    train_model_cifar10(alexnet, epochs=5, batch_size=128, resize_shape=(64, 64), data_fraction=0.1)
+# alexnet uses (228x228), cifar is only 32x32. upscaling required
+# if __name__ == "__main__":
+#     alexnet = AlexNet(1000)
+#     train_model_cifar10(alexnet, epochs=5, batch_size=128, resize_shape=(64, 64), data_fraction=0.1)
     
