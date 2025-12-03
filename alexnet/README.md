@@ -4,6 +4,8 @@ this file is for my quick reference / revision whenever required.
 
 <img width="1116" height="373" alt="image" src="https://github.com/user-attachments/assets/7ae629b7-22b3-4998-9a63-030fbcea1341" />
 
+`ImageNet Classification with Deep Convolutional Neural Networks`
+
 
 ## tabular summary of the architecture:
 
