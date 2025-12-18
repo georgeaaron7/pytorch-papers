@@ -7,10 +7,7 @@
 | VGGNet | [paper](https://arxiv.org/pdf/1409.1556) | [code](vggnet/main.py) |
 | AlexNet | [paper](https://proceedings.neurips.cc/paper_files/paper/2012/file/c399862d3b9d6b76c8436e924a68c45b-Paper.pdf) | [code](alexnet/main.py) |
 | UNet | [paper](https://arxiv.org/pdf/1505.04597) | [code](unet/main.py) |
-| VAE | [paper](https://arxiv.org/pdf/1906.02691) | [code](vae/main.py) |
 | ResNet | [paper](https://arxiv.org/abs/1512.03385) | [code](resnet) |
-| CLIP | [paper](https://arxiv.org/pdf/2103.00020) | [code](clip) |
-| DDPM | [paper](https://arxiv.org/abs/2006.11239) | [code](ddpm) |
 | Attention | [paper](https://arxiv.org/pdf/1706.03762) | [code](transformer) |
 
 ~23ECB0F06
