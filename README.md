@@ -9,6 +9,6 @@
 | UNet | [paper](https://arxiv.org/pdf/1505.04597) | [code](unet/main.py) |
 | ResNet | [paper](https://arxiv.org/abs/1512.03385) | [code](resnet) |
 | Attention | [paper](https://arxiv.org/pdf/1706.03762) | [code](https://github.com/georgeaaron7/attention-is-all-i-need) |
-| VAE | [paper]() | pending |
-| CLIP | | [paper]() | pending |
-| DDPM | | [paper]() | pending |
+| VAE | [paper](https://arxiv.org/pdf/1906.02691) | pending  |
+| CLIP |  [paper](https://arxiv.org/pdf/2103.00020) | pending |
+| DDPM | [paper](https://arxiv.org/pdf/2006.11239) | pending |
