@@ -9,5 +9,3 @@
 | UNet | [paper](https://arxiv.org/pdf/1505.04597) | [code](unet/main.py) |
 | ResNet | [paper](https://arxiv.org/abs/1512.03385) | [code](resnet) |
 | Attention | [paper](https://arxiv.org/pdf/1706.03762) | [code](transformer) |
-
-~23ECB0F06
